@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: agenticanalytics
+  datasource:
+    url: jdbc:postgresql://localhost:5432/agentic
+    driver-class-name: org.postgresql.Driver
+    username: agentic
+    password: agentic
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        '[format_sql]': true
+  ai:
+    bedrock:
+      converse:
+        chat:
+          options:
+            model: global.anthropic.claude-sonnet-4-6
